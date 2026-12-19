@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "brand": "acosys",
+  "files": {
+    "AcosysClient_x64.asar": {
+      "version": "8.1.6527",
+      "sha256": "6f113e7b3df4783b2aad7acfed918a4655ae72439974357529badb9c085d2bfe",
+      "size": 43387443,
+      "updatedAt": "2026-12-19T05:35:45.391Z"
+    },
+    "AcosysClient_x64_win7.asar": {
+      "version": "8.1.6527",
+      "sha256": "6f113e7b3df4783b2aad7acfed918a4655ae72439974357529badb9c085d2bfe",
+      "size": 43387443,
+      "updatedAt": "2026-12-19T05:35:45.391Z"
+    },
+    "AcosysClient_x86.asar": {
+      "version": "8.1.6527",
+      "sha256": "6f113e7b3df4783b2aad7acfed918a4655ae72439974357529badb9c085d2bfe",
+      "size": 43387443,
+      "updatedAt": "2026-12-19T05:35:45.391Z"
+    },
+    "AcosysClient_x86_win7.asar": {
+      "version": "8.1.6527",
+      "sha256": "6f113e7b3df4783b2aad7acfed918a4655ae72439974357529badb9c085d2bfe",
+      "size": 43387443,
+      "updatedAt": "2026-12-19T05:35:45.391Z"
+    },
+    "app-linux-x64.asar": {
+      "version": "8.1.6526",
+      "sha256": "0045c3d5f661887d6f6b7bdc0b4b828161f0c47ef2bca6a370c789de42478e84",
+      "size": 43382367,
+      "updatedAt": "2026-12-17T18:25:41.672Z"
+    },
+    "app-linux-x64.zip": {
+      "version": "8.1.6526",
+      "sha256": "27449e90038c19ea36e34ee779ec0d75a90412d81b89287f4f6be8c4b81b93ac",
+      "size": 18808480,
+      "updatedAt": "2026-12-17T18:25:41.672Z"
+    },
+    "app-linux.asar": {
+      "version": "8.1.6526",
+      "sha256": "0045c3d5f661887d6f6b7bdc0b4b828161f0c47ef2bca6a370c789de42478e84",
+      "size": 43382367,
+      "updatedAt": "2026-12-17T18:25:41.672Z"
+    },
+    "app-linux.zip": {
+      "version": "8.1.6526",
+      "sha256": "27449e90038c19ea36e34ee779ec0d75a90412d81b89287f4f6be8c4b81b93ac",
+      "size": 18808480,
+      "updatedAt": "2026-12-17T18:25:41.672Z"
+    },
+    "app-x64.zip": {
+      "version": "8.1.6527",
+      "sha256": "d680b8c486f3008827317edb263df9ff6ae3b276c4b048eaf350dc06995f271a",
+      "size": 18868477,
+      "updatedAt": "2026-12-19T05:35:45.391Z"
+    },
+    "app-x86.zip": {
+      "version": "8.1.6527",
+      "sha256": "e5c9994b7f670a0960bdb081ffa0144e80ad6bd779526e95da4ab9f066811c41",
+      "size": 18868477,
+      "updatedAt": "2026-12-19T05:35:45.391Z"
+    },
+    "app.asar": {
+      "version": "8.1.6527",
+      "sha256": "6f113e7b3df4783b2aad7acfed918a4655ae72439974357529badb9c085d2bfe",
+      "size": 43387443,
+      "updatedAt": "2026-12-19T05:35:45.391Z"
+    },
+    "app.zip": {
+      "version": "8.1.6527",
+      "sha256": "d680b8c486f3008827317edb263df9ff6ae3b276c4b048eaf350dc06995f271a",
+      "size": 18868477,
+      "updatedAt": "2026-12-19T05:35:45.391Z"
+    }
+  }
+}
